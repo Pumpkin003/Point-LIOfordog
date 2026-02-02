@@ -26,8 +26,8 @@ mapping:
     gyr_cov_output: 1000 
     b_acc_cov: 0.0001 
     b_gyr_cov: 0.0001 
-    imu_meas_acc_cov: 1 #0.1 # 2
-    imu_meas_omg_cov: 1 #0.1 # 2 
+    imu_meas_acc_cov: 0.1 #0.1 # 2
+    imu_meas_omg_cov: 0.1 #0.1 # 2 
     gyr_cov_input: 0.01 # for IMU as input model
     acc_cov_input: 0.1 # for IMU as input model
     plane_thr: 0.03 # 0.05, the threshold for plane criteria, the smaller, the flatter a plane
@@ -36,8 +36,8 @@ mapping:
     gravity: [0.0, 0.0, -9.810] # [-0.30, 0.880, -9.76] # liosam [0.0, 9.810, 0.0] # # preknown gravity, use when imu_en is false or start from a non-stationary state
     gravity_init: [0.0, 0.0, -9.810] # preknown gravity in the initial IMU frame for unstationary start or in the initial LiDAR frame for using without IMU
     extrinsic_T: [ 0.1710, 0, 0.0908]
-    extrinsic_R: [ 1, 0, 0, 
-                   0, 1, 0, 
+    extrinsic_R: [ 0, -1, 0, 
+                   1, 0, 0, 
                    0, 0, 1]
 
 odometry: 
